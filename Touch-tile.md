@@ -1,0 +1,1 @@
+The pads work better if there is a harder bottom with a conductive edge. The top can be slightly softer as it makes the downward pressure required a little lighter. 
